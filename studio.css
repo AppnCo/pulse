@@ -3762,6 +3762,12 @@ body.fx-drag-copy .insp-fx-row.fx-dragging::after { content: '+'; position: abso
     background: var(--bg-2, #1a1426); border-color: color-mix(in srgb, var(--text-3) 45%, var(--border));
 }
 .track-item .track-buttons .t-mini.m-del:hover { background: #3a1820; color: #F87171; border-color: rgba(248,113,113,0.5); }
+.fx-panel-header .fx-ur { display: inline-flex; gap: 2px; margin-left: auto; margin-right: 4px; }
+.fx-panel-header .fx-ur + .fx-cp { margin-left: 0; }
+.fx-panel-header .fx-ur button { width: 24px; height: 22px; padding: 0; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); color: rgba(255,255,255,0.8); cursor: pointer; }
+.fx-panel-header .fx-ur button:hover:not(:disabled) { background: rgba(168,85,247,0.25); color: #fff; border-color: rgba(168,85,247,0.5); }
+.fx-panel-header .fx-ur button:disabled { opacity: 0.3; cursor: default; }
+.ana-narrow .fx-panel-header .fx-ur { margin-right: 2px; flex-shrink: 0; }
 .fx-panel-header .fx-cp { display: inline-flex; gap: 4px; margin-left: auto; margin-right: 6px; }
 .fx-panel-header .fx-cp button { height: 22px; padding: 0 8px; border-radius: 6px; font: 600 11px/20px inherit; font-family: inherit;
     background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); color: var(--text-2); cursor: pointer; }
