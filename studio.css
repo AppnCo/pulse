@@ -3267,6 +3267,7 @@ body[data-left-tool="fade"] .timeline-tracks .clip { cursor: ew-resize; }
 .st-looks { grid-template-columns: repeat(2, auto); }
 .st-look.on { background: #2a1840; border-color: #A855F7; color: #fff; }
 .cu-panel { width: 900px; max-width: calc(100vw - 16px); }
+.cu-panel.cu-util { width: 480px; }
 .cu-fp { left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100% - 24px); }
 .cu-looks { grid-template-columns: repeat(2, auto); }
 .cu-look.on { background: #2a1840; border-color: #A855F7; color: #fff; }
