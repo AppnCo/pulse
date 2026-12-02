@@ -2788,7 +2788,10 @@ body.is-splitting, body.is-splitting * { cursor: col-resize !important; }
 .fx-panel.plug-win.dragging { box-shadow: 0 28px 80px rgba(0,0,0,0.7), 0 0 0 1px rgba(168,85,247,.35); }
 .insp-fx { position: relative; }
 .insp-fx-row.can-drag { cursor: grab; }
-.insp-fx-row.fx-dragging { cursor: grabbing; z-index: 5; position: relative; box-shadow: 0 6px 16px rgba(0,0,0,.5), 0 0 0 1px var(--violet-2); background: color-mix(in srgb, var(--violet-2) 40%, var(--bg-1)); pointer-events: none; }
+.insp-fx-row.fx-dragging { cursor: grabbing; pointer-events: none; opacity: .35; outline: 1px dashed var(--violet-2); outline-offset: -1px; }
+.insp-fx-row.fx-drag-ghost { position: fixed; z-index: 10000; margin: 0; pointer-events: none; overflow: visible; opacity: .78; box-shadow: 0 10px 24px rgba(0,0,0,.55), 0 0 0 1px var(--violet-2); background: color-mix(in srgb, var(--violet-2) 40%, var(--bg-1)); border-radius: 6px; display: flex; align-items: center; }
+.insp-fx-row.fx-drag-ghost .insp-del, .insp-fx-row.fx-drag-ghost .fx-swap { display: none; }
+.insp-fx-row.fx-drag-ghost .ghost-plus { display: block; position: absolute; right: -8px; top: -8px; width: 18px; height: 18px; border-radius: 50%; background: #22c55e; color: #fff; font: 700 13px/18px -apple-system, sans-serif; text-align: center; box-shadow: 0 0 0 2px rgba(0,0,0,.45); z-index: 2; }
 body.fx-drag-on, body.fx-drag-on * { cursor: grabbing !important; user-select: none; -webkit-user-select: none; }
 .fx-drop-mark { position: absolute; left: 0; right: 0; height: 2px; border-radius: 2px; background: var(--violet-2); box-shadow: 0 0 6px var(--violet-glow); pointer-events: none; }
 .track-item.pend-del, .timeline-track.pend-del, .strip.pend-del { display: none !important; }
@@ -3412,7 +3415,6 @@ body[data-left-tool="fade"] .timeline-tracks .clip { cursor: ew-resize; }
 button .p-ic { color: currentColor; }
 .dz-icon .p-ic, .global-drop-icon .p-ic { width: 34px; height: 34px; stroke-width: 1.5; }
 .strip.fx-drop-target { outline: 2px solid var(--violet-2, #A855F7); outline-offset: -2px; }
-body.fx-drag-copy .insp-fx-row.fx-dragging::after { content: '+'; position: absolute; right: -6px; top: -6px; width: 14px; height: 14px; border-radius: 50%; background: #22c55e; color: #fff; font: 700 11px/14px -apple-system, sans-serif; text-align: center; }
 .strip-send-row { position: relative; }
 .strip-send-row .sb-pow, .strip-send-row .sb-swap { position: absolute; top: 1px; bottom: 1px; display: none; place-items: center; width: 13px; border-radius: 3px; font-size: 9px; color: #c4b5fd; background: rgba(20,14,30,.85); cursor: pointer; z-index: 2; }
 .strip-send-row .sb-pow { left: 1px; } .strip-send-row .sb-pow svg { width: 9px; height: 9px; }
