@@ -28,6 +28,9 @@
                 <div class="master-meter" data-tooltip="Niveau de sortie" data-tooltip-placement="bottom">
                     <div class="master-meter-rail"><div class="master-meter-bar" id="masterMeter"></div></div>
                 </div>
+                <div class="cpu-meter" id="cpuMeter" hidden data-tooltip="Charge du moteur audio : ce que le son demande au processeur. Vers 100 %, ça craque : retire des plugins lourds (gamme Analogique) ou agrandis la mémoire tampon (Réglages)" data-tooltip-placement="bottom">
+                    <span class="cpu-lab">CPU</span><span class="cpu-rail"><i class="cpu-bar" id="cpuBar"></i><i class="cpu-peak" id="cpuPeak"></i></span><b class="cpu-val" id="cpuVal">0 %</b>
+                </div>
                 <span class="save-indicator" id="saveIndicator">—</span>
                 <button class="btn-ghost btn-inspector" id="btnInspector" data-tooltip="Afficher ou cacher les réglages de la piste sélectionnée, à gauche" data-tooltip-placement="bottom" aria-label="Réglages de la piste">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line></svg>

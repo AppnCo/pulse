@@ -4076,3 +4076,12 @@ body.qh-on .float-tip { display: none !important; }
 .eq-range .eq-range-l { padding: 0 2px 0 7px; }
 .eq-range:not(.custom) .eq-range-in { display: none; }
 .eq-range.custom .eq-range-more { display: none; }
+.cpu-meter { display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 8px; border-radius: 7px; border: 1px solid rgba(255,255,255,.08); background: rgba(255,255,255,.03); font: 600 10px/1 system-ui, sans-serif; color: var(--text-3, #9a8cb8); letter-spacing: .08em; }
+.cpu-meter[hidden] { display: none; }
+.cpu-meter .cpu-rail { position: relative; width: 54px; height: 6px; border-radius: 3px; background: rgba(255,255,255,.08); overflow: hidden; }
+.cpu-meter .cpu-bar { position: absolute; left: 0; top: 0; bottom: 0; width: 0; border-radius: 3px; background: linear-gradient(90deg, #7C3AED, #C084FC); transition: width .2s linear, background .2s; }
+.cpu-meter .cpu-peak { position: absolute; top: -1px; bottom: -1px; width: 2px; left: 0; background: #e9d5ff; opacity: .8; transition: left .2s linear; }
+.cpu-meter .cpu-val { min-width: 30px; text-align: right; color: var(--text-2, #cbbfe3); letter-spacing: 0; font-variant-numeric: tabular-nums; }
+.cpu-meter.warn .cpu-bar { background: linear-gradient(90deg, #d97706, #fbbf24); }
+.cpu-meter.hot .cpu-bar { background: linear-gradient(90deg, #dc2626, #f87171); }
+.cpu-meter.hot .cpu-val { color: #fca5a5; }
