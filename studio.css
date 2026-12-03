@@ -2062,10 +2062,10 @@ body.tool-scissors .timeline-tracks .clip {
 .set-btn:hover { border-color: var(--violet-2); }
 .set-num { width: 62px; padding: 5px 6px; border-radius: 6px; font: inherit; font-size: 12.5px; text-align: right; background: var(--bg-1); color: var(--text-1); border: 1px solid var(--border); }
 .vol-curve { position: absolute; left: 0; top: 0; z-index: 6; cursor: crosshair; overflow: visible; }
-.vol-fill { fill: rgba(251, 191, 36, 0.10); pointer-events: none; }
-.vol-line { fill: none; stroke: #FBBF24; stroke-width: 2; pointer-events: none; }
-.vol-pt { fill: #1A1206; stroke: #FBBF24; stroke-width: 2; cursor: grab; }
-.vol-pt:hover { fill: #FBBF24; }
+.vol-fill { fill: var(--ac, #FBBF24); fill-opacity: .13; pointer-events: none; }
+.vol-line { fill: none; stroke: var(--ac, #FBBF24); stroke-width: 2; pointer-events: none; }
+.vol-pt { fill: #1A1206; stroke: var(--ac, #FBBF24); stroke-width: 2; cursor: grab; }
+.vol-pt:hover { fill: var(--ac, #FBBF24); }
 body.automation-mode .clip { opacity: 0.75; }
 .export-loud { display: flex; gap: 10px; align-items: flex-start; margin: 4px 0 14px; padding: 10px 12px; border-radius: 12px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.3); cursor: pointer; }
 .export-loud input { margin-top: 3px; accent-color: #10B981; flex-shrink: 0; }
@@ -2959,8 +2959,8 @@ body.fx-drag-on, body.fx-drag-on * { cursor: grabbing !important; user-select: n
 .clip-fx-pill:hover, .clip-fx-logo:hover { background: var(--violet-2, #A855F7); }
 .clip-fx-pill i { font-style: normal; opacity: .7; padding-left: 1px; }
 .clip-fx-pill i:hover { opacity: 1; color: #FECACA; }
-.vol-pt.is-sel { fill: #FBBF24; stroke: #fff; }
-.vol-sel-box { fill: rgba(251, 191, 36, .12); stroke: #FBBF24; stroke-dasharray: 4 3; pointer-events: none; }
+.vol-pt.is-sel { fill: var(--ac, #FBBF24); stroke: #fff; }
+.vol-sel-box { fill: var(--ac, #FBBF24); fill-opacity: .12; stroke: var(--ac, #FBBF24); stroke-dasharray: 4 3; pointer-events: none; }
 .track-item .t-auto { margin-top: 3px; }
 .track-item .t-auto .auto-chip { position: static; display: inline-block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
 body.automation-mode .track-item .t-vol, body.automation-mode .track-item .vu-mini { display: none; }
@@ -4087,3 +4087,7 @@ body.qh-on .float-tip { display: none !important; }
 .cpu-meter.warn .cpu-bar { background: linear-gradient(90deg, #d97706, #fbbf24); }
 .cpu-meter.hot .cpu-bar { background: linear-gradient(90deg, #dc2626, #f87171); }
 .cpu-meter.hot .cpu-val { color: #fca5a5; }
+.vol-val { fill: var(--ac, #FBBF24); font: 600 10px/1 system-ui, sans-serif; pointer-events: none; paint-order: stroke; stroke: rgba(10, 8, 16, .85); stroke-width: 3px; }
+.auto-bubble { position: fixed; z-index: 10000; display: none; pointer-events: none; padding: 5px 8px; border-radius: 6px; background: rgba(18, 16, 24, .94); border: 1px solid var(--ac, #FBBF24); color: #ddd; font: 11px/1.45 system-ui, sans-serif; white-space: nowrap; box-shadow: 0 4px 14px rgba(0,0,0,.5); }
+.auto-bubble span { color: #888; }
+.auto-bubble b { color: var(--ac, #FBBF24); }
