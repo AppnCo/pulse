@@ -956,6 +956,9 @@
   "Mode d'écriture": "Write mode",
   "Réglages de base": "Basics",
   "Effacer": "Clear",
+  "Écriture": "Writing",
+  "Automatisés": "Automated",
+  "Plugins": "Plugins",
   "Courbe effacée (⌘Z pour la retrouver)": "Curve cleared (⌘Z to get it back)",
   "Automation effacée (⌘Z pour la retrouver)": "Automation cleared (⌘Z to get it back)",
   "Automation masquée": "Automation hidden",
@@ -1827,6 +1830,10 @@
   [
    "Import impossible : (.+)",
    "Import failed: $1"
+  ],
+  [
+   "Mode : (.+?)",
+   "Mode: $1"
   ],
   [
    "Délai de piste : (.+?) ms…",

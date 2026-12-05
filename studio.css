@@ -4091,3 +4091,6 @@ body.qh-on .float-tip { display: none !important; }
 .auto-bubble { position: fixed; z-index: 10000; display: none; pointer-events: none; padding: 5px 8px; border-radius: 6px; background: rgba(18, 16, 24, .94); border: 1px solid var(--ac, #FBBF24); color: #ddd; font: 11px/1.45 system-ui, sans-serif; white-space: nowrap; box-shadow: 0 4px 14px rgba(0,0,0,.5); }
 .auto-bubble span { color: #888; }
 .auto-bubble b { color: var(--ac, #FBBF24); }
+.track-ctx-menu .auto-pick { display: flex; align-items: center; gap: 8px; }
+.track-ctx-menu .auto-dot { width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid; flex: none; box-sizing: border-box; }
+.track-ctx-menu .auto-pick.is-cur { color: #fff; font-weight: 600; }
