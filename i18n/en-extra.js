@@ -171,6 +171,7 @@ delete exact['🔴 Ça enregistre sur « # », seulement dans la zone sélection
 
 const patterns = [
   P('Mode : §', 'Mode: $1'),
+  P('§Trim — décale la courbe existante tant que tu tiens le réglage (ses mouvements restent), puis revient comme Touch', '$1Trim — offsets the existing curve while you hold the control (its moves stay), then returns like Touch'), P('Mode Trim : §', 'Trim mode: $1'),
   P('Ouvrir « § » dans une ligne sous la piste', 'Open “$1” in a lane below the track'), P('Fermer la ligne de « § »', 'Close the “$1” lane'),
   P('Délai de piste : § ms…', 'Track delay: $1 ms…'), P('Délai de « § » : § ms', 'Delay of “$1”: $2 ms'), P('Délai de « § » retiré', 'Delay of “$1” removed'),
   P('Délai de piste — §', 'Track delay — $1'), P('Notes — §', 'Notes — $1'),

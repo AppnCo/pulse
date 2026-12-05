@@ -1837,6 +1837,14 @@
    "Mode: $1"
   ],
   [
+   "(.+?)Trim — décale la courbe existante tant que tu tiens le réglage \\(ses mouvements restent\\), puis revient comme Touch",
+   "$1Trim — offsets the existing curve while you hold the control (its moves stay), then returns like Touch"
+  ],
+  [
+   "Mode Trim : (.+?)",
+   "Trim mode: $1"
+  ],
+  [
    "Ouvrir « (.+?) » dans une ligne sous la piste",
    "Open “$1” in a lane below the track"
   ],
