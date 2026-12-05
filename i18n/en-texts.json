@@ -958,6 +958,7 @@
   "Effacer": "Clear",
   "Écriture": "Writing",
   "Automatisés": "Automated",
+  "Clic : afficher cette courbe sur la piste · × : fermer la ligne": "Click: show this curve on the track · ×: close the lane",
   "Plugins": "Plugins",
   "Courbe effacée (⌘Z pour la retrouver)": "Curve cleared (⌘Z to get it back)",
   "Automation effacée (⌘Z pour la retrouver)": "Automation cleared (⌘Z to get it back)",
@@ -1834,6 +1835,14 @@
   [
    "Mode : (.+?)",
    "Mode: $1"
+  ],
+  [
+   "Ouvrir « (.+?) » dans une ligne sous la piste",
+   "Open “$1” in a lane below the track"
+  ],
+  [
+   "Fermer la ligne de « (.+?) »",
+   "Close the “$1” lane"
   ],
   [
    "Délai de piste : (.+?) ms…",

@@ -4094,3 +4094,17 @@ body.qh-on .float-tip { display: none !important; }
 .track-ctx-menu .auto-pick { display: flex; align-items: center; gap: 8px; }
 .track-ctx-menu .auto-dot { width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid; flex: none; box-sizing: border-box; }
 .track-ctx-menu .auto-pick.is-cur { color: #fff; font-weight: 600; }
+.auto-lanes-labels, .auto-lanes { display: flex; flex-direction: column; gap: 2px; flex-shrink: 0; }
+.auto-lanes-labels.is-group-collapsed, .auto-lanes.is-group-collapsed { display: none; }
+.auto-lanes-labels { margin-left: 22px; }
+.auto-lanes-labels.in-group { margin-left: 36px; }
+.auto-lanes { margin: 0 8px 0 0; }
+.auto-lane-label, .auto-lane { height: 56px; box-sizing: border-box; }
+.auto-lane { position: relative; background: rgba(255, 255, 255, 0.025); border-radius: 6px; overflow: hidden; }
+.auto-lane .vol-curve { position: absolute; inset: 0; }
+.auto-lane-label { display: flex; align-items: center; gap: 8px; padding: 0 8px 0 12px; border-radius: 6px; background: rgba(255, 255, 255, 0.035); color: var(--text-2, #c9c3d9); font-size: 12px; cursor: pointer; }
+.auto-lane-label:hover { background: rgba(255, 255, 255, 0.07); color: #fff; }
+.auto-lane-label .auto-dot { width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid; flex: none; box-sizing: border-box; }
+.auto-lane-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.auto-lane-x { background: none; border: 0; color: inherit; opacity: .55; font-size: 16px; line-height: 1; cursor: pointer; padding: 2px 4px; }
+.auto-lane-x:hover { opacity: 1; }
