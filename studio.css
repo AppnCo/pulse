@@ -3775,7 +3775,7 @@ button .p-ic { color: currentColor; }
 .fx-head-tight .fx-panel-header .fx-help-btn { margin-right: 4px; }
 .fx-head-tight .fx-panel-header .fx-title { min-width: 0; }
 .fx-head-tight .fx-panel-header { gap: 6px; }
-.fx-head-tight .fx-panel-header .fx-title .fx-nm { font-size: .88em; letter-spacing: 0; }
+.fx-head-tight .fx-panel-header .fx-title .fx-nm { font-size: .86em; letter-spacing: -.005em; }
 .fx-head-tight .fx-panel-header .fx-title .fx-trk, .fx-head-tight .fx-panel-header .fx-title > i:not(.fx-cat) { display: none; }   
 .fx-panel-header .fx-ur { display: inline-flex; gap: 2px; margin-left: auto; margin-right: 4px; }
 .fx-panel-header .fx-ur + .fx-cp { margin-left: 0; }
@@ -3788,6 +3788,12 @@ button .p-ic { color: currentColor; }
     background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); color: var(--text-2); cursor: pointer; }
 .fx-panel-header .fx-cp button:hover:not(:disabled) { background: rgba(168,85,247,0.25); color: #fff; border-color: rgba(168,85,247,0.5); }
 .fx-panel-header .fx-cp button:disabled { opacity: 0.35; cursor: default; }
+.fx-preset-menu .ctx-head { padding: 6px 12px 3px; font: 700 9.5px/1.2 inherit; font-family: inherit; letter-spacing: .12em; text-transform: uppercase; color: rgba(200,180,255,.55); }
+.fx-preset-menu .ctx-item.on { color: #d8b4fe; }
+.fx-preset-menu .fx-preset-name { margin: 4px 8px 6px; width: calc(100% - 16px); box-sizing: border-box; height: 24px; padding: 0 8px; border-radius: 6px; border: 1px solid rgba(168,85,247,.5); background: #120a20; color: #fff; font: 500 12px inherit; font-family: inherit; }
+.fx-panel-header .fx-cp .fx-cp-presets { white-space: nowrap; }
+.fx-head-tight .fx-panel-header .fx-cp { gap: 2px; margin-right: 2px; }
+.fx-head-tight .fx-panel-header .fx-cp button { width: 20px; }
 .eq-hover.eq-hb { pointer-events: auto; display: grid; grid-template-columns: auto auto auto; gap: 6px; align-items: stretch;
     padding: 5px 6px; border-radius: 8px; background: rgba(20,14,30,.96); border: 1px solid #3a2c50; box-shadow: 0 6px 18px rgba(0,0,0,.45); }
 .eq-hb .hb-c1, .eq-hb .hb-c3 { display: flex; flex-direction: column; justify-content: space-between; align-items: center; gap: 4px; }
