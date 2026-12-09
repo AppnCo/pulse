@@ -172,7 +172,7 @@ delete exact['🔴 Ça enregistre sur « # », seulement dans la zone sélection
 const patterns = [
   P('Mode : §', 'Mode: $1'),
   P('§Trim — décale la courbe existante tant que tu tiens le réglage (ses mouvements restent), puis revient comme Touch', '$1Trim — offsets the existing curve while you hold the control (its moves stay), then returns like Touch'), P('Mode Trim : §', 'Trim mode: $1'),
-  P('Ouvrir « § » dans une ligne sous la piste', 'Open “$1” in a lane below the track'), P('Fermer la ligne de « § »', 'Close the “$1” lane'),
+  P('Ouvrir « § » dans une ligne sous la piste', 'Open “$1” in a lane below the track'), P('Ouvrir « § » dans une ligne sous le bus', 'Open “$1” in a lane below the bus'), P('Fermer la ligne de « § »', 'Close the “$1” lane'),
   P('Délai de piste : § ms…', 'Track delay: $1 ms…'), P('Délai de « § » : § ms', 'Delay of “$1”: $2 ms'), P('Délai de « § » retiré', 'Delay of “$1” removed'),
   P('Délai de piste — §', 'Track delay — $1'), P('Notes — §', 'Notes — $1'),
   P('Région décalée de § ms', 'Region shifted by $1 ms'), P('§ régions jointes en une seule — ⌘Z pour revenir en arrière', '$1 regions joined into one — ⌘Z to undo'),
@@ -261,7 +261,7 @@ Object.assign(exact, {
   'Gain automatique : Pulse remonte le volume perdu par la compression. Éteint = tu règles « Rattrapage » toi-même': 'Auto gain: Pulse brings back the volume lost to compression. Off = you set "Make-up" yourself',
   'Auto gain allumé : Pulse compense le volume': 'Auto gain on: Pulse makes up the volume', 'Auto gain éteint : rattrapage à 0 dB, à régler toi-même': 'Auto gain off: make-up at 0 dB, set it yourself',
   // automation
-  'Mode d\'écriture': 'Write mode', 'Réglages de base': 'Basics', 'Effacer': 'Clear', 'Écriture': 'Writing', 'Automatisés': 'Automated', 'Clic : afficher cette courbe sur la piste · × : fermer la ligne': 'Click: show this curve on the track · ×: close the lane', 'Plugins': 'Plugins',
+  'Mode d\'écriture': 'Write mode', 'Réglages de base': 'Basics', 'Effacer': 'Clear', 'Écriture': 'Writing', 'Automatisés': 'Automated', 'Clic : afficher cette courbe sur la piste · × : fermer la ligne': 'Click: show this curve on the track · ×: close the lane', 'Clic : afficher cette courbe sur le bus · × : fermer la ligne': 'Click: show this curve on the bus · ×: close the lane', 'Plugins': 'Plugins',
   'Courbe effacée (⌘Z pour la retrouver)': 'Curve cleared (⌘Z to get it back)', 'Automation effacée (⌘Z pour la retrouver)': 'Automation cleared (⌘Z to get it back)',
   'Automation masquée': 'Automation hidden',
   '🎚 Automation — touche un réglage (fader, pan, envoi, plugin) : sa courbe s\'affiche sur la piste. Clique pour poser un point, double-clic pour l\'enlever (A pour quitter)': '🎚 Automation — touch a control (fader, pan, send, plug-in): its curve shows on the track. Click to add a point, double-click to remove it (A to leave)',

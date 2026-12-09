@@ -4115,3 +4115,4 @@ body.qh-on .float-tip { display: none !important; }
 .auto-lane-x { background: none; border: 0; color: inherit; opacity: .55; font-size: 16px; line-height: 1; cursor: pointer; padding: 2px 4px; }
 .auto-lane-x:hover { opacity: 1; }
 .auto-chip[data-mode="trim"] { border-color: rgba(56, 189, 248, .65); color: #38BDF8; }   
+.auto-lanes-labels.is-bus { margin-left: 22px; }
