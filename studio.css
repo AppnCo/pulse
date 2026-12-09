@@ -4116,3 +4116,11 @@ body.qh-on .float-tip { display: none !important; }
 .auto-lane-x:hover { opacity: 1; }
 .auto-chip[data-mode="trim"] { border-color: rgba(56, 189, 248, .65); color: #38BDF8; }   
 .auto-lanes-labels.is-bus { margin-left: 22px; }
+.auto-lane-add { display: inline-block; vertical-align: top; width: 18px; height: 18px; margin-left: 4px; padding: 0; border-radius: 9px; border: 1px solid rgba(251, 191, 36, .55); background: rgba(26, 18, 6, .88); color: #FBBF24; font-size: 13px; line-height: 15px; text-align: center; cursor: pointer; }
+.auto-lane-add:hover { background: rgba(251, 191, 36, .22); color: #fff; }
+.auto-chip-wrap { position: absolute; top: 3px; left: calc(var(--tl-sl, 0px) + 8px); z-index: 9; display: flex; align-items: flex-start; }
+.auto-chip-wrap .auto-chip { position: static; }
+.auto-chip-wrap .auto-lane-add { height: 17px; width: 17px; line-height: 14px; }
+.track-item .t-auto { display: flex; align-items: center; }
+.track-item .t-auto .auto-chip { min-width: 0; }
+.track-item .t-auto .auto-lane-add { flex: none; }
