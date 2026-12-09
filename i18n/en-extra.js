@@ -589,11 +589,11 @@ patterns.push(P('❄ Gel de « § » en cours…', '❄ Freezing “$1”…'), 
 
 // Piste de tempo : tempo et signature qui changent (27/10/2026)
 Object.assign(exact, {
-  'Tempo': 'Tempo', 'Cacher la piste de tempo (⌥T)': 'Hide the tempo track (⌥T)', 'Afficher la piste de tempo (⌥T)': 'Show the tempo track (⌥T)',
+  'Tempo': 'Tempo', 'Cacher la piste de tempo (G)': 'Hide the tempo track (G)', 'Afficher la piste de tempo (G)': 'Show the tempo track (G)',
   'Cacher la piste de tempo': 'Hide the tempo track', 'Piste de tempo': 'Tempo track',
-  'Piste de tempo : le tempo et la signature peuvent changer en cours de morceau (⌥T)': 'Tempo track: tempo and time signature can change during the song (⌥T)',
-  'Piste de tempo : double-clic pour changer le tempo à une mesure, glisse un point pour régler (⌥T pour la cacher)': 'Tempo track: double-click to change the tempo at a bar, drag a point to adjust (⌥T to hide it)',
-  'Piste de tempo cachée (⌥T pour la revoir)': 'Tempo track hidden (⌥T to show it again)',
+  'Piste de tempo : le tempo et la signature peuvent changer en cours de morceau (G)': 'Tempo track: tempo and time signature can change during the song (G)',
+  'Piste de tempo : double-clic pour changer le tempo à une mesure, glisse un point pour régler (G pour la cacher)': 'Tempo track: double-click to change the tempo at a bar, drag a point to adjust (G to hide it)',
+  'Piste de tempo cachée (G pour la revoir)': 'Tempo track hidden (G to show it again)',
   'Signature : clic pour la changer': 'Time signature: click to change it',
   'Tempo du début du morceau (BPM)': 'Tempo at the start of the song (BPM)',
   'Temps par mesure au début du morceau (3 = valse, 4 = le plus courant)': 'Beats per bar at the start of the song (3 = waltz, 4 = most common)',
