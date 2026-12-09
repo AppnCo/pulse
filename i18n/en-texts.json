@@ -986,6 +986,7 @@
   "Pas assez de place avant cette phrase (elle commence au tout début du morceau)": "Not enough room before this phrase (it starts at the very beginning of the song)",
   "Réglage dessiné : clique pour en choisir un autre. En mode A, toucher un réglage (fader, pan, envoi, plugin) affiche sa courbe ici": "Drawn setting: click to pick another. In A mode, touching a control (fader, pan, send, plugin) shows its curve here",
   "lit la courbe sans la changer": "plays the curve without changing it",
+  "courbe ignorée (gardée) : le réglage reste où il est": "curve ignored (kept): the control stays where it is",
   "écrit tant que tu tiens le réglage, puis revient à la courbe": "writes while you hold the control, then returns to the curve",
   "écrit jusqu'à l'arrêt de la lecture": "writes until playback stops",
   "réécrit tout depuis le départ de la lecture": "rewrites everything from where playback started",
