@@ -4141,3 +4141,7 @@ body.automation-mode .track-item .t-auto { width: max-content; }
 body.automation-mode .track-item .t-auto .auto-chip { flex-shrink: 0; max-width: 84px; }
 body.automation-mode .track-item .track-info { overflow: visible; }
 body.automation-mode .timeline-group-row.has-auto .group-count { display: none; }   
+.clip-fade-overlay.is-tape + .fade-curve-handle { display: none; }
+.clip-fade-overlay.is-tape line, .clip-fade-overlay.is-tape path { stroke: #67E8F9; stroke-dasharray: 4 3; }
+.clip-fade-overlay.is-tape { background: linear-gradient(var(--tape-dir, 90deg), transparent, rgba(103, 232, 249, .16)); }
+.clip-fade-overlay.is-tape.in { --tape-dir: 270deg; }
