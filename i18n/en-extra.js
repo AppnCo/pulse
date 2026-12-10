@@ -750,3 +750,20 @@ Object.assign(exact, { 'NIVEAU': 'LEVEL', 'LONGUEUR': 'LENGTH', 'VITESSE': 'SPEE
   'Ghost reverb (en haut) ou Stutter (en bas)': 'Ghost reverb (up) or Stutter (down)', 'Niveau de l\'effet (par rapport au bout)': 'Effect level (relative to the part)', 'Longueur de l\'effet, en temps': 'Effect length, in beats',
   'Vitesse des coups (stutter, hachée, ping-pong, trémolo)': 'Hit speed (stutter, chopped, ping-pong, tremolo)', 'Mouvement gauche-droite': 'Left-right movement', 'Taille de la reverb : pièce → cathédrale': 'Reverb size: room → cathedral',
   'Couleur : sombre → brillante': 'Tone: dark → bright', 'Les coups accélèrent vers la fin (en bas = oui)': 'Hits speed up toward the end (down = on)', 'Ghost coupée en rythme (en bas = oui)': 'Ghost chopped in rhythm (down = on)', 'Le stutter monte en volume (en bas = oui)': 'Stutter rises in volume (down = on)' });
+// 10/12 : restes relevés par i18n-collecte
+Object.assign(exact, { 'Aide rapide': 'Quick help', 'Aide rapide : explique ce que tu survoles': 'Quick help: explains whatever you hover',
+  'Charge du moteur audio : ce que le son demande au processeur. Vers 100 %, ça craque : retire des plugins lourds (gamme Analogique) ou agrandis la mémoire tampon (Réglages)': 'Audio engine load: what the sound asks of the processor. Near 100 %, it crackles: remove heavy plugins (Analog range) or raise the buffer size (Settings)',
+  'Emplacement libre : clique pour mettre un effet ici (ou glisses-y un plugin)': 'Empty slot: click to put an effect here (or drop a plugin on it)',
+  'Lire la licence': 'Read the licence', 'Molette de la souris': 'Mouse wheel', 'Molette seule': 'Wheel only',
+  'Seulement la molette d\'une souris classique : le trackpad et la Magic Mouse défilent toujours dans les deux sens': 'Only a classic mouse wheel: the trackpad and Magic Mouse still scroll both ways',
+  'Pédales': 'Pedals', 'Pédale Chorus': 'Chorus Pedal', 'Pédale Flanger': 'Flanger Pedal', 'Pédale Phaser': 'Phaser Pedal', 'Pédale Trémolo': 'Tremolo Pedal',
+  'le Chorus Pulse en pédale : épaissit et fait bouger le son': 'the Pulse Chorus as a pedal: thickens the sound and makes it move',
+  'le Flanger Pulse en pédale : le balayage « avion »': 'the Pulse Flanger as a pedal: the “jet plane” sweep',
+  'le Phaser Pulse en pédale : des creux qui tournent, rond et doux': 'the Pulse Phaser as a pedal: rotating notches, round and soft',
+  'le Trémolo Pulse en pédale : le volume qui pulse en rythme': 'the Pulse Tremolo as a pedal: volume pulsing in time',
+  'la tranche voix complète : préampli à lampe qui fait saigner la voix, dé-esseur, EQ voix et compresseur optique (Violet, Or, Crème, Électrique, Braise)': 'the complete vocal strip: tube preamp that makes the voice bleed, de-esser, vocal EQ and optical compressor (Violet, Gold, Cream, Electric, Ember)',
+  'la voix parle à travers un synthé : robot rap sur une note, robot chanté qui suit ta voix, chœur en accord': 'the voice talks through a synth: one-note rap robot, sung robot that follows your voice, chord choir',
+  'Vocodeur': 'Vocoder', 'Piano à queue :': 'Grand piano:', 'd\'Alexander Holm, licence Creative Commons BY 3.0': 'by Alexander Holm, Creative Commons BY 3.0 licence',
+  'À propos de Pulse': 'About Pulse', 'Harmoniseur 910': 'Harmonizer 910', 'Égaliseur P1': 'Equalizer P1', 'Souffle': 'Breath',
+  '— © 2026 AppnCo, tous droits réservés. Logiciel privé : copie, revente et partage interdits sans accord écrit d\'AppnCo. Tes morceaux restent à toi.': '— © 2026 AppnCo, all rights reserved. Private software: copying, reselling and sharing are forbidden without AppnCo\'s written consent. Your songs remain yours.' });
+patterns.push(P('Piano à queue § — §', 'Grand piano $1 — $2'));
