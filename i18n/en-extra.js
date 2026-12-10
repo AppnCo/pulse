@@ -745,3 +745,8 @@ Object.assign(exact, { 'Accélère': 'Speed up', 'Hachée': 'Chopped', 'Monte': 
 Object.assign(exact, { 'Retirer': 'Remove', 'OK': 'OK', 'Effet retiré': 'Effect removed', 'Enlever la région créée': 'Remove the created region',
   'Écouter en boucle dans le morceau (la région change pendant que tu règles)': 'Loop it in the song (the region changes while you adjust)',
   'Pas assez de place avant ce bout (il commence au tout début du morceau)': 'Not enough room before this part (it starts at the very beginning of the song)' });
+Object.assign(exact, { 'NIVEAU': 'LEVEL', 'LONGUEUR': 'LENGTH', 'VITESSE': 'SPEED', 'MOUVEMENT': 'MOVEMENT', 'TAILLE': 'SIZE', 'COULEUR': 'TONE', 'HAUTEUR': 'PITCH', 'ACCÉLÈRE': 'SPEED UP', 'HACHÉE': 'CHOPPED', 'MONTE': 'RISE',
+  'RÉVERB INVERSÉE  ·  RAFALE RYTHMIQUE': 'REVERSE REVERB  ·  RHYTHMIC BURST', 'Glisser · molette · double-clic = départ': 'Drag · wheel · double-click = default', 'Fermer (la région reste)': 'Close (the region stays)',
+  'Ghost reverb (en haut) ou Stutter (en bas)': 'Ghost reverb (up) or Stutter (down)', 'Niveau de l\'effet (par rapport au bout)': 'Effect level (relative to the part)', 'Longueur de l\'effet, en temps': 'Effect length, in beats',
+  'Vitesse des coups (stutter, hachée, ping-pong, trémolo)': 'Hit speed (stutter, chopped, ping-pong, tremolo)', 'Mouvement gauche-droite': 'Left-right movement', 'Taille de la reverb : pièce → cathédrale': 'Reverb size: room → cathedral',
+  'Couleur : sombre → brillante': 'Tone: dark → bright', 'Les coups accélèrent vers la fin (en bas = oui)': 'Hits speed up toward the end (down = on)', 'Ghost coupée en rythme (en bas = oui)': 'Ghost chopped in rhythm (down = on)', 'Le stutter monte en volume (en bas = oui)': 'Stutter rises in volume (down = on)' });
