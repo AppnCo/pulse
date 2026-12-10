@@ -1601,7 +1601,12 @@
   "Brillante": "Bright",
   "Écouter l'effet puis le bout": "Listen to the effect, then the part",
   "Glisser haut / bas · molette · double-clic = valeur de départ": "Drag up / down · wheel · double-click = default",
-  "Début de la phrase · choisis une plage pour un autre bout": "Start of the phrase · select a range for another part"
+  "Début de la phrase · choisis une plage pour un autre bout": "Start of the phrase · select a range for another part",
+  "Retirer": "Remove",
+  "OK": "OK",
+  "Effet retiré": "Effect removed",
+  "Enlever la région créée": "Remove the created region",
+  "Écouter en boucle dans le morceau (la région change pendant que tu règles)": "Loop it in the song (the region changes while you adjust)"
  },
  "patterns": [
   [

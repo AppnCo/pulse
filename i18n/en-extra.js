@@ -742,3 +742,6 @@ Object.assign(exact, { 'Ghost / Stutter…': 'Ghost / Stutter…', 'Ghost reverb
 Object.assign(exact, { 'Accélère': 'Speed up', 'Hachée': 'Chopped', 'Monte': 'Rise', 'G → D': 'L → R', 'temps': 'beats', 'Écouter': 'Listen', 'Pièce': 'Room', 'Salle': 'Hall', 'Cathédrale': 'Cathedral', 'Sombre': 'Dark', 'Neutre': 'Neutral', 'Brillante': 'Bright',
   'Écouter l\'effet puis le bout': 'Listen to the effect, then the part', 'Glisser haut / bas · molette · double-clic = valeur de départ': 'Drag up / down · wheel · double-click = default',
   'Début de la phrase · choisis une plage pour un autre bout': 'Start of the phrase · select a range for another part' });
+Object.assign(exact, { 'Retirer': 'Remove', 'OK': 'OK', 'Effet retiré': 'Effect removed', 'Enlever la région créée': 'Remove the created region',
+  'Écouter en boucle dans le morceau (la région change pendant que tu règles)': 'Loop it in the song (the region changes while you adjust)',
+  'Pas assez de place avant ce bout (il commence au tout début du morceau)': 'Not enough room before this part (it starts at the very beginning of the song)' });

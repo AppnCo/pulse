@@ -4200,6 +4200,9 @@ body.automation-mode .timeline-group-row.has-auto .group-count { display: none; 
 .gfx-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid #221d2c; }
 .gfx-play { display: flex; align-items: center; gap: 6px; padding: 6px 12px 6px 8px; border: 1px solid #2c2638; border-radius: 7px; background: #0d0b12; color: #cfc8dc; font: inherit; font-size: 11px; font-weight: 600; cursor: pointer; }
 .gfx-play:hover, .gfx-play.on { border-color: var(--gfx); color: var(--gfx); }
+.gfx-foot-r { display: flex; gap: 8px; }
+.gfx-del { padding: 6px 12px; border: 1px solid #2c2638; border-radius: 7px; background: transparent; color: #8a829c; font: inherit; font-size: 11px; font-weight: 600; cursor: pointer; }
+.gfx-del:hover { color: #f1edf7; border-color: #4a4158; }
 .gfx-ok { padding: 7px 22px; border: 0; border-radius: 7px; background: var(--gfx); color: #120f19; font: inherit; font-size: 11.5px; font-weight: 700; letter-spacing: .04em; cursor: pointer; box-shadow: 0 0 14px var(--gfx-dim); }
 .gfx-ok:hover { filter: brightness(1.1); }
 .gfx-ok:disabled { opacity: .4; cursor: default; }
