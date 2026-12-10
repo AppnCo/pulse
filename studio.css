@@ -4166,3 +4166,6 @@ body.automation-mode .timeline-group-row.has-auto .group-count { display: none; 
 .gfx-del:hover { color: #f1ecf8; border-color: #4a4358; }
 .gfx-ok { padding: 6px 24px; border: 0; border-radius: 6px; background: var(--gfx); color: #110e17; font: inherit; font-size: 11.5px; font-weight: 800; letter-spacing: .06em; cursor: pointer; }
 .gfx-ok:hover { filter: brightness(1.1); }
+.ana-narrow.fx-head-tight .fx-panel-header { gap: 3px; padding-left: 6px; padding-right: 6px; }
+.ana-narrow.fx-head-tight .fx-panel-header .fx-cp { gap: 2px; margin-right: 0; }
+.ana-narrow.fx-head-tight .fx-panel-header .fx-cp button { padding: 0 4px; }
