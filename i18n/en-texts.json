@@ -2138,7 +2138,12 @@
   "Type de reverb": "Reverb type",
   "Le caractère de la pièce (Studio, Salle, Cathédrale, Plaque…) : clic sur le nom = la liste, ‹ › = précédent / suivant": "The character of the room (Studio, Hall, Cathedral, Plate…): click on the name = the list, ‹ › = previous / next",
   "Type": "Type",
-  "Double-clic : départ": "Double-click: default"
+  "Double-clic : départ": "Double-click: default",
+  "Compresseur en service : clic = allumer / éteindre": "Compressor in: click = on / off",
+  "Limiteur en service : clic = allumer / éteindre": "Limiter in: click = on / off",
+  "Simple : les réglages essentiels": "Simple: the essential settings",
+  "Avancé : tous les réglages": "Advanced: all the settings",
+  "Ferme la fenêtre du plugin : ses réglages restent.": "Closes the plugin window: its settings stay."
  },
  "patterns": [
   [
