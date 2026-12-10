@@ -731,3 +731,11 @@ Object.assign(exact, { 'Drill': 'Drill', 'Lo-fi': 'Lo-fi', 'Batterie': 'Drums', 
   'Longueur caisse': 'Snare length', 'Longueur charley': 'Hi-hat length', 'Couleur': 'Tone', 'Humain': 'Human', 'Son du kit': 'Kit sound', 'Kick qui tient': 'Long kick', 'Tout serré': 'All tight',
   'Poussiéreux': 'Dusty', 'Joué à la main': 'Hand-played', 'Ça cogne': 'Hits hard',
   'Régler la batterie : accord et longueur des pièces, couleur, saturation, jeu humain (par-dessus le son du kit)': 'Shape the drums: tune and length of each piece, tone, saturation, human feel (on top of the kit sound)' });
+// Fenêtre Ghost / Stutter (10/12)
+Object.assign(exact, { 'Ghost / Stutter…': 'Ghost / Stutter…', 'Ghost reverb': 'Ghost reverb', 'Stutter': 'Stutter', 'Longueur': 'Length', 'Vitesse': 'Speed', 'accélère': 'speeds up',
+  '½ temps': '½ beat', '1 temps': '1 beat', '2 temps': '2 beats', '1 mesure': '1 bar', 'Mouvement': 'Movement', 'Fixe': 'Still', 'Gauche → droite': 'Left → right', 'Ping-pong': 'Ping-pong', 'Trémolo': 'Tremolo',
+  'Taille': 'Size', 'Hauteur': 'Pitch', 'Niveau': 'Level', 'Hachée en rythme': 'Chopped in rhythm', 'Monte en volume': 'Rises in volume', '▶ Écouter': '▶ Listen', '■ Stop': '■ Stop', 'Poser': 'Place',
+  'pièce': 'room', 'salle': 'hall', 'cathédrale': 'cathedral', 'sombre': 'dark', 'neutre': 'neutral', 'brillante': 'bright', 'Ce bout est silencieux': 'This part is silent', 'Ce bout est silencieux : rien à utiliser': 'This part is silent: nothing to use',
+  'La reverb à l\'envers qui monte et aspire le son': 'Reversed reverb that swells and sucks into the sound', 'Le début du bout répété en rafale': 'The start of the part repeated in bursts',
+  'Pas assez de place avant ce bout (il commence au tout début du morceau)': 'Not enough room before this part (it starts at the very beginning of the song)',
+  'Début de la phrase (choisis une plage sur la région pour prendre un autre bout)': 'Start of the phrase (select a range on the region to use another part)' });
