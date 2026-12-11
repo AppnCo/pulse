@@ -2615,7 +2615,31 @@
   ", retour A1 · Limiteur éteint · Gain": ", A1 return · Limiter off · Gain",
   "Doubleur": "Doubler",
   "Console 8 bits": "8-bit console",
-  "● Tout le son · style": "● Whole sound · style"
+  "● Tout le son · style": "● Whole sound · style",
+  "Aucune perte, fichier lourd. Pour faire masteriser ou garder une copie parfaite.": "No loss, big file. For mastering or keeping a perfect copy.",
+  "Autre couleur": "Other color",
+  "Chaque piste séparée": "Each track separately",
+  "Groupes": "Groups",
+  "Hauteur : les coups montent ou descendent jusqu'à ce nombre de demi-tons": "Pitch: the hits go up or down by up to this many semitones",
+  "Le plus simple : TikTok, YouTube, WhatsApp, mail… très bonne qualité.": "The simplest: TikTok, YouTube, WhatsApp, email… very good quality.",
+  "MP3 léger": "Light MP3",
+  "Nouveau dossier": "New folder",
+  "Nouveau groupe (bus)": "New group (bus)",
+  "Petit fichier": "Small file",
+  "Pitch +": "Pitch +",
+  "Pitch −": "Pitch −",
+  "Plus de couleurs…  (⌥C)": "More colors…  (⌥C)",
+  "Pour envoyer vite une démo par message.": "To quickly send a demo by message.",
+  "Pour poster et partager": "To post and share",
+  "Qualité maximale": "Maximum quality",
+  "Remonte le morceau pour qu'il sonne aussi fort que possible sans saturer. Conseillé pour poster ou envoyer.": "Raises the song so it sounds as loud as possible without clipping. Recommended for posting or sending.",
+  "Sauvegarder le projet": "Save the project",
+  "Tout dans un seul fichier, pour le rouvrir plus tard ou sur un autre ordi.": "Everything in a single file, to reopen later or on another computer.",
+  "Un fichier par piste (voix, instru…), pour un ingé son ou pour mixer ailleurs.": "One file per track (vocals, beat…), for a sound engineer or to mix elsewhere.",
+  "Volume au maximum": "Maximum volume",
+  "cette piste dans un bus : un seul volume et un même son pour toutes": "this track into a bus: one volume and the same sound for all",
+  "cette piste dans un dossier : juste pour ranger, le son ne change pas": "this track into a folder: just to tidy up, the sound does not change",
+  "conseillé": "recommended"
  },
  "patterns": [
   [
@@ -3729,6 +3753,10 @@
   [
    "Tout le son · (.+?) · (.+?)",
    "Whole sound · $T1 · $2"
+  ],
+  [
+   "Bus (.+?) → Retour (.+?)",
+   "Bus $1 → Return $2"
   ]
  ]
 }
