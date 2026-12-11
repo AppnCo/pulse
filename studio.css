@@ -4169,3 +4169,6 @@ body.automation-mode .timeline-group-row.has-auto .group-count { display: none; 
 .ana-narrow.fx-head-tight .fx-panel-header { gap: 3px; padding-left: 6px; padding-right: 6px; }
 .ana-narrow.fx-head-tight .fx-panel-header .fx-cp { gap: 2px; margin-right: 0; }
 .ana-narrow.fx-head-tight .fx-panel-header .fx-cp button { padding: 0 4px; }
+.kb-tip { position: fixed; z-index: 9999; pointer-events: none; padding: 5px 9px; border-radius: 9px; font-size: 11px; color: rgba(255,255,255,.75); background: rgba(20,14,32,.94); border: 1px solid rgba(168,85,247,.45); box-shadow: 0 6px 18px rgba(0,0,0,.45); opacity: 0; transform: translateY(-3px); transition: opacity .18s, transform .18s; white-space: nowrap; }
+.kb-tip.on { opacity: 1; transform: none; }
+.kb-tip kbd { margin-left: 4px; padding: 1px 6px; border-radius: 5px; background: rgba(168,85,247,.25); color: #fff; font-weight: 600; font-size: 11px; line-height: 1.4; }

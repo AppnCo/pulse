@@ -1001,3 +1001,14 @@ Object.assign(exact, {
   'Point de départ tout fait : règle plusieurs boutons d\'un coup. Tu peux ajuster ensuite.': 'Ready-made starting point: sets several controls at once. You can adjust afterwards.',
 });
 patterns.push(['Un clic choisit « (.+?) » pour (.+?)\\.', 'One click picks "$1" for $2.'], ['Style « (.+?) »', 'Style "$1"']);
+// 11/12 : raccourcis de vitesse (W, ⌥Tab, + / − du pavé)
+Object.assign(exact, {
+  'Place le curseur dans la région, puis W': 'Put the cursor inside the region, then W',
+  'Plus d\'attaque après le curseur sur cette piste': 'No more attacks after the cursor on this track',
+  'Plus d\'attaque avant le curseur sur cette piste': 'No more attacks before the cursor on this track',
+  'Choisis une région à décaler': 'Pick a region to nudge', 'Choisis une piste': 'Pick a track',
+  'Curseur : attaque suivante / précédente sur la piste choisie (puis B pour couper)': 'Cursor: next / previous attack on the selected track (then B to split)',
+  'Fondu jusqu\'au curseur : d\'entrée si le curseur est dans la 1re moitié de la région, de sortie sinon': 'Fade to the cursor: fade-in if the cursor is in the first half of the region, fade-out otherwise',
+  'Décaler la région choisie d\'un cran de la grille': 'Nudge the selected region by one grid step',
+  '+ / − (pavé)': '+ / − (keypad)',
+});
