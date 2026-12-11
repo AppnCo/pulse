@@ -59,8 +59,8 @@ window.PulseI18n = (function() {
     const I = window.PulseI18n;
     let texts = null, compiled = [], observer = null;
     const missing = new Set();
-    const SKIP = '[contenteditable="true"], input, textarea, select, script, style, .no-tx, .track-name, .clip-name, .group-name, .send-name, .strip-name, .me-title, .marker-label, .t-name, .project-name, #projectName, .lyrics, #lyrics';
-    const ATTRS = ['data-tooltip', 'placeholder', 'title', 'aria-label'];
+    const SKIP = '[contenteditable="true"], input, textarea, script, style, .no-tx, .track-name, .clip-name, .group-name, .send-name, .strip-name, .me-title, .marker-label, .t-name, .project-name, #projectName, .lyrics, #lyrics';
+    const ATTRS = ['data-tooltip', 'placeholder', 'title', 'aria-label', 'label'];
 
     async function loadTexts() {
         if (I.current() !== 'en') { texts = null; return; }
@@ -74,7 +74,7 @@ window.PulseI18n = (function() {
         if (!core || !/[A-Za-zÀ-ÿ]/.test(core)) return s;
         const hit = texts.exact[core];
         if (hit !== undefined) return m[1] + hit + m[3];
-        for (const [re, rep] of compiled) if (re.test(core)) return m[1] + core.replace(re, rep) + m[3];
+        for (const [re, rep] of compiled) if (re.test(core)) return m[1] + core.replace(re, (...g) => rep.replace(/\$(T?)(\d)/g, (_, t, i) => t ? tx(g[+i]) : g[+i])) + m[3];
         missing.add(core);
         return s;
     }
