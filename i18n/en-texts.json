@@ -2150,7 +2150,11 @@
   "Ouvrir / fermer la table de mixage (X)": "Open / close the mixer (X)",
   "Retour d'effet": "Effect return",
   "Monte ou baisse le volume. Le chiffre affiché est en dB (0 = volume d'origine).": "Raises or lowers the volume. The number shown is in dB (0 = original volume).",
-  "⌘ + clic = 0 dB": "⌘ + click = 0 dB"
+  "⌘ + clic = 0 dB": "⌘ + click = 0 dB",
+  "Vitesse : la cadence des coups (stutter, hachée, ping-pong, trémolo)": "Speed: the rate of the hits (stutter, chopped, ping-pong, tremolo)",
+  "la cadence des coups": "the rate of the hits",
+  "Garder la région et fermer (Entrée)": "Keep the region and close (Enter)",
+  "Garder la région et fermer": "Keep the region and close"
  },
  "patterns": [
   [
