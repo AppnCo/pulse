@@ -2698,7 +2698,16 @@
   "Aucune région choisie ne passe à cet endroit": "No chosen region passes this point",
   "✓ Pulse tourne maintenant depuis ton ordinateur, comme un logiciel. Tes projets ont été transférés.": "✓ Pulse now runs from your computer, like a regular app. Your projects have been moved over.",
   "Tes anciens projets seront transférés au prochain lancement avec Internet — rien n'est perdu.": "Your old projects will be moved over at the next launch with Internet — nothing is lost.",
-  "Relâchement auto allumé : éteins « Auto » pour le régler à la main": "Auto release on: turn off \"Auto\" to set it by hand"
+  "Relâchement auto allumé : éteins « Auto » pour le régler à la main": "Auto release on: turn off \"Auto\" to set it by hand",
+  "Allume ou éteint cette fenêtre. Allumée, elle explique tout ce que tu survoles : boutons, réglages, pistes, plugins.": "Turns this window on or off. When on, it explains everything you hover: buttons, controls, tracks, plugins.",
+  "⌘ + clic = tous les M dans le même état": "⌘ + click = all M buttons in the same state",
+  "⌥ + clic = toutes les pistes": "⌥ + click = all tracks",
+  "⌥ + clic = toutes les tracks": "⌥ + click = all tracks",
+  "Écrit tant que tu tiens le réglage, puis revient à la courbe — click to change": "Writes while you hold the control, then returns to the curve — click to change",
+  "Écrit tant que tu tiens le réglage, puis revient à la courbe — clic pour changer": "Writes while you hold the control, then returns to the curve — click to change",
+  "Écho · click": "Echo · click",
+  "Écho · clic": "Echo · click",
+  "Point de départ tout fait : règle plusieurs boutons d'un coup. Tu peux ajuster ensuite.": "Ready-made starting point: sets several controls at once. You can adjust afterwards."
  },
  "patterns": [
   [
@@ -4140,6 +4149,14 @@
   [
    "Grille : (.+?)",
    "Grid: $T1"
+  ],
+  [
+   "Un clic choisit « (.+?) » pour (.+?)\\.",
+   "One click picks \"$1\" for $2."
+  ],
+  [
+   "Style « (.+?) »",
+   "Style \"$1\""
   ]
  ]
 }

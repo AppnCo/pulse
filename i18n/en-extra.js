@@ -991,3 +991,13 @@ patterns.push(
   ['Clic : (Outil .+?)', 'Click: $T1'], ['⌘ \\+ clic : (Outil .+?)', '⌘ + click: $T1'], ['Clic droit : (Outil .+?)', 'Right-click: $T1'],
   ['Grille : automatique \\(suit le zoom\\)', 'Grid: automatic (follows the zoom)'], ['Grille : (.+?)', 'Grid: $T1'],
 );
+// 11/12 : aide rapide en anglais (relevé de tous les boutons : écran principal, mixeur, plugins Simple et Avancé)
+Object.assign(exact, {
+  'Allume ou éteint cette fenêtre. Allumée, elle explique tout ce que tu survoles : boutons, réglages, pistes, plugins.': 'Turns this window on or off. When on, it explains everything you hover: buttons, controls, tracks, plugins.',
+  '⌘ + clic = tous les M dans le même état': '⌘ + click = all M buttons in the same state', '⌥ + clic = toutes les pistes': '⌥ + click = all tracks', '⌥ + clic = toutes les tracks': '⌥ + click = all tracks',
+  'Écrit tant que tu tiens le réglage, puis revient à la courbe — click to change': 'Writes while you hold the control, then returns to the curve — click to change',
+  'Écrit tant que tu tiens le réglage, puis revient à la courbe — clic pour changer': 'Writes while you hold the control, then returns to the curve — click to change',
+  'Écho · click': 'Echo · click', 'Écho · clic': 'Echo · click',
+  'Point de départ tout fait : règle plusieurs boutons d\'un coup. Tu peux ajuster ensuite.': 'Ready-made starting point: sets several controls at once. You can adjust afterwards.',
+});
+patterns.push(['Un clic choisit « (.+?) » pour (.+?)\\.', 'One click picks "$1" for $2.'], ['Style « (.+?) »', 'Style "$1"']);
