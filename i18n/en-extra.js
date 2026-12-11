@@ -589,9 +589,9 @@ patterns.push(P('❄ Gel de « § » en cours…', '❄ Freezing “$1”…'), 
 
 // Piste de tempo : tempo et signature qui changent (27/10/2026)
 Object.assign(exact, {
-  'Tempo': 'Tempo', 'Cacher la piste de tempo (G)': 'Hide the tempo track (G)', 'Afficher la piste de tempo (G)': 'Show the tempo track (G)',
+  'Tempo': 'Tempo', 'Cacher la piste de tempo (⌥T)': 'Hide the tempo track (⌥T)', 'Afficher la piste de tempo (⌥T)': 'Show the tempo track (⌥T)',
   'Cacher la piste de tempo': 'Hide the tempo track', 'Piste de tempo': 'Tempo track',
-  'Piste de tempo : le tempo et la signature peuvent changer en cours de morceau (G)': 'Tempo track: tempo and time signature can change during the song (G)',
+  'Piste de tempo : le tempo et la signature peuvent changer en cours de morceau (⌥T)': 'Tempo track: tempo and time signature can change during the song (⌥T)',
   'Piste de tempo : double-clic pour changer le tempo à une mesure, glisse un point pour régler (G pour la cacher)': 'Tempo track: double-click to change the tempo at a bar, drag a point to adjust (G to hide it)',
   'Piste de tempo cachée (G pour la revoir)': 'Tempo track hidden (G to show it again)',
   'Signature : clic pour la changer': 'Time signature: click to change it',
@@ -1007,6 +1007,7 @@ Object.assign(exact, {
   'Plus d\'attaque après le curseur sur cette piste': 'No more attacks after the cursor on this track',
   'Plus d\'attaque avant le curseur sur cette piste': 'No more attacks before the cursor on this track',
   'Choisis une région à décaler': 'Pick a region to nudge', 'Choisis une piste': 'Pick a track',
+  'Choisir du curseur jusqu\'à l\'attaque suivante (G encore : jusqu\'à la suivante) — puis B, Suppr…': 'Select from the cursor to the next attack (G again: to the one after) — then B, Delete…',
   'Curseur : attaque suivante / précédente sur la piste choisie (puis B pour couper)': 'Cursor: next / previous attack on the selected track (then B to split)',
   'Fondu jusqu\'au curseur : d\'entrée si le curseur est dans la 1re moitié de la région, de sortie sinon · souris sur une région : jusqu\'à la souris': 'Fade to the cursor: fade-in if the cursor is in the first half of the region, fade-out otherwise · mouse over a region: to the mouse',
   'Décaler la région choisie d\'un cran de la grille': 'Nudge the selected region by one grid step',
