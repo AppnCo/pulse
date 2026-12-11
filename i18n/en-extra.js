@@ -970,3 +970,24 @@ patterns.push(
   ['Choisis d\'abord le passage : glisse sur ta prise \\(ou clique un clip\\), puis (.+?)', 'First choose the passage: drag over your take (or click a clip), then $1'],
   ['Réglages de « (.+?) » copiés \\((\\d+) plugins?\\) — ⌥⌘V pour les coller', 'Settings of "$1" copied ($2 plugin(s)) — ⌥⌘V to paste them'],
 );
+// 11/12 : derniers messages flash à valeurs
+patterns.push(
+  ['(.+?) : (\\d+) passages posés sur sa piste( \\(retiré de la prise\\))? — ⌘Z pour annuler', '$1: $2 passages placed on its track — ⌘Z to undo'],
+  ['(.+?) : passage posé sur sa piste \\(retiré de la prise\\) — ⌘Z pour annuler', '$1: passage placed on its track (removed from the take) — ⌘Z to undo'],
+  ['(.+?) : passage posé sur sa piste — ⌘Z pour annuler', '$1: passage placed on its track — ⌘Z to undo'],
+  ['Réglage (.+?) copié — clic droit sur un plugin d\'une autre piste : « Coller »', '$1 setting copied — right-click a plugin on another track: "Paste"'],
+  ['Réglage (.+?) copié — « Coller » en haut du même plugin sur une autre piste', '$1 setting copied — "Paste" at the top of the same plugin on another track'],
+  ['(.+?) remplacé par (.+?)', '$1 replaced by $2'], ['« (.+?) » collé sur « (.+?) » avec le réglage de « (.+?) »', '"$1" pasted on "$2" with the setting from "$3"'],
+  ['(\\d+) groupes envoyés vers la sortie stéréo(.*)', '$1 groups sent to the stereo output$2'], ['(\\d+) groupes envoyés vers (.+?)', '$1 groups sent to $2'],
+  ['(.+?) ajouté : ses réglages sont à part', '$1 added: its settings are separate'],
+  ['(.+?) ajouté sur (\\d+) pistes? — les réglages restent propres à chaque piste', '$1 added on $2 track(s) — settings stay separate for each track'],
+  ['(.+?) copié sur « (.+?) » \\(réglage compris\\) — ⌘Z pour annuler', '$1 copied to "$2" (setting included) — ⌘Z to undo'], ['(.+?) déplacé sur « (.+?) » — ⌘Z pour annuler', '$1 moved to "$2" — ⌘Z to undo'],
+  ['Réglages de « (.+?) » collés sur (\\d+) pistes', 'Settings of "$1" pasted on $2 tracks'], ['Réglages de « (.+?) » collés sur « (.+?) »', 'Settings of "$1" pasted on "$2"'],
+  ['✓ (.+?) posée sur « (.+?) », juste avant le bout choisi \\(⌘Z pour annuler\\)', '✓ $1 placed on "$2", just before the chosen part (⌘Z to undo)'],
+  ['✓ (.+?) posée sur « (.+?) », juste avant la phrase \\(⌘Z pour annuler\\)', '✓ $1 placed on "$2", just before the phrase (⌘Z to undo)'],
+  ['✓ (.+?) posée sur « (.+?) » \\(⌘Z pour annuler\\)', '✓ $1 placed on "$2" (⌘Z to undo)'], ['Réglage ([AB])', 'Setting $1'],
+  ['✓ (\\d+) régions? montées? au volume maximum — ⌘Z pour revenir en arrière', '✓ $1 region(s) raised to maximum volume — ⌘Z to go back'],
+  ['✓ (\\d+) régions? normalisées? : crête à (.+?) dB — ⌘Z pour revenir en arrière', '✓ $1 region(s) normalized: peak at $2 dB — ⌘Z to go back'],
+  ['Clic : (Outil .+?)', 'Click: $T1'], ['⌘ \\+ clic : (Outil .+?)', '⌘ + click: $T1'], ['Clic droit : (Outil .+?)', 'Right-click: $T1'],
+  ['Grille : automatique \\(suit le zoom\\)', 'Grid: automatic (follows the zoom)'], ['Grille : (.+?)', 'Grid: $T1'],
+);
