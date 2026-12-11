@@ -909,3 +909,6 @@ Object.assign(exact, {
   'conseillé': 'recommended',
 });
 patterns.push(P('Bus § → Retour §', 'Bus $1 → Return $2'));
+
+// 11/12 : éditeur d'instruments (tonalités, accords, outils)
+Object.assign(exact, { 'Do majeur': 'C major', 'Do mineur': 'C minor', 'Do# majeur': 'C# major', 'Do# mineur': 'C# minor', 'Ré majeur': 'D major', 'Ré mineur': 'D minor', 'Ré# majeur': 'D# major', 'Ré# mineur': 'D# minor', 'Mi majeur': 'E major', 'Mi mineur': 'E minor', 'Fa majeur': 'F major', 'Fa mineur': 'F minor', 'Fa# majeur': 'F# major', 'Fa# mineur': 'F# minor', 'Sol majeur': 'G major', 'Sol mineur': 'G minor', 'Sol# majeur': 'G# major', 'Sol# mineur': 'G# minor', 'La majeur': 'A major', 'La mineur': 'A minor', 'La# majeur': 'A# major', 'La# mineur': 'A# minor', 'Si majeur': 'B major', 'Si mineur': 'B minor', '1/8 triolet': '1/8 triplet', 'Aucune': 'None', 'Basse': 'Bass', 'Clavier': 'Keyboard', 'Force au hasard': 'Random velocity', 'Majeur': 'Major', 'Majeur 7': 'Major 7', 'Note seule': 'Single note', 'Outils…': 'Tools…', 'Quinte (power)': 'Fifth (power)' });
