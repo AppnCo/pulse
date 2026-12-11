@@ -184,7 +184,7 @@ const patterns = [
   P('Limiteur : style §', 'Limiter: $1 style'), P('§ pistes affichées', '$1 tracks shown'),
   P('Transposer de § demi-tons', 'Transpose by $1 semitones'), P('Transposer de § demi-ton', 'Transpose by $1 semitone'),
   P('Vitesse × § (deux fois plus lent)', 'Speed × $1 (twice as slow)'), P('Vitesse × § (deux fois plus vite)', 'Speed × $1 (twice as fast)'), P('Vitesse × §', 'Speed × $1'),
-  P('Fondu d\'entrée §', 'Fade in $1'), P('Fondu de sortie §', 'Fade out $1'),
+  P('Fondu d\'entrée §', 'Fade in $1'), P('Fondu de sortie §', 'Fade out $1'), P('Fondus de 10 ms sur § régions', '10 ms fades on $1 regions'), P('Fondus de 10 ms sur § région', '10 ms fades on $1 region'),
   P('Prise § — clique pour la remettre devant', 'Take $1 — click to bring it to the front'),
   P('Prise § — clique pour la remettre devant · glisse pour ne garder que ce passage', 'Take $1 — click to bring it to the front · drag to keep only this part'),
   P('§ · § piste', '$1 · $2 track'), P('§ · § pistes', '$1 · $2 tracks'),
@@ -632,7 +632,7 @@ patterns.push(
 exact['Changer de bus… (même niveau, même courbe)'] = 'Change bus… (same level, same curve)';
 exact['Changer de bus (le niveau est gardé)'] = 'Change bus (the level is kept)';
 patterns.push(P('Afficher § à droite (ses effets)', 'Show $1 on the right (its effects)'));
-exact['Scinder les régions choisies à la tête de lecture (comme le double-clic sur une région)'] = 'Split the selected regions at the playhead (like double-clicking a region)';
+exact['Scinder les régions choisies à la tête de lecture (comme le double-clic sur une région) · souris sur une région : là où est la souris'] = 'Split the selected regions at the playhead (like double-clicking a region) · mouse over a region: at the mouse';
 patterns.push(P('« § » rangé dans « § » — double-clic sur le nom pour le renommer', '"$1" moved into "$2" — double-click the name to rename it'));
 patterns.push(P('§ groupes rangés dans « § » — double-clic sur le nom pour le renommer', '$1 groups moved into "$2" — double-click the name to rename it'));
 // Écho avancé (17/11)

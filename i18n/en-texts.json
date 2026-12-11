@@ -1405,7 +1405,7 @@
   "Répéter la région choisie une fois de plus, juste après (autant de fois que tu appuies)": "Repeat the chosen region once more, right after (as many times as you press)",
   "Changer de bus… (même niveau, même courbe)": "Change bus… (same level, same curve)",
   "Changer de bus (le niveau est gardé)": "Change bus (the level is kept)",
-  "Scinder les régions choisies à la tête de lecture (comme le double-clic sur une région)": "Split the selected regions at the playhead (like double-clicking a region)",
+  "Scinder les régions choisies à la tête de lecture (comme le double-clic sur une région) · souris sur une région : là où est la souris": "Split the selected regions at the playhead (like double-clicking a region) · mouse over a region: at the mouse",
   "Temps droite": "Right time",
   "= gauche": "= left",
   "Usure": "Wear",
@@ -3139,6 +3139,14 @@
   [
    "Fondu de sortie (.+?)",
    "Fade out $1"
+  ],
+  [
+   "Fondus de 10 ms sur (.+?) régions",
+   "10 ms fades on $1 regions"
+  ],
+  [
+   "Fondus de 10 ms sur (.+?) région",
+   "10 ms fades on $1 region"
   ],
   [
    "Prise (.+?) — clique pour la remettre devant",
