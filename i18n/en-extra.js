@@ -616,8 +616,8 @@ patterns.push(
 Object.assign(exact, {
   'Caler la boucle sur la région choisie (ou les régions choisies)': 'Set the loop to the chosen region (or regions)',
   'Clic pour régler · clic maintenu et glisser pour changer l\'ordre · clic droit pour copier ou supprimer': 'Click to adjust · click, hold and drag to reorder · right-click to copy or remove',
-  'Effacer ce qui est à droite du curseur de base': 'Erase what is right of the playhead',
-  'Effacer ce qui est à gauche du curseur de base (sur la piste choisie)': 'Erase what is left of the playhead (on the chosen track)',
+  'Effacer ce qui est à droite du curseur de base · souris sur une région : à droite de la souris': 'Erase what is right of the playhead · mouse over a region: right of the mouse',
+  'Effacer ce qui est à gauche du curseur de base (sur la piste choisie) · souris sur une région : à gauche de la souris': 'Erase what is left of the playhead (on the chosen track) · mouse over a region: left of the mouse',
   'Répéter la région choisie une fois de plus, juste après (autant de fois que tu appuies)': 'Repeat the chosen region once more, right after (as many times as you press)',
 });
 // Import .mid avec sa carte de tempo (27/10)
@@ -1008,7 +1008,7 @@ Object.assign(exact, {
   'Plus d\'attaque avant le curseur sur cette piste': 'No more attacks before the cursor on this track',
   'Choisis une région à décaler': 'Pick a region to nudge', 'Choisis une piste': 'Pick a track',
   'Curseur : attaque suivante / précédente sur la piste choisie (puis B pour couper)': 'Cursor: next / previous attack on the selected track (then B to split)',
-  'Fondu jusqu\'au curseur : d\'entrée si le curseur est dans la 1re moitié de la région, de sortie sinon': 'Fade to the cursor: fade-in if the cursor is in the first half of the region, fade-out otherwise',
+  'Fondu jusqu\'au curseur : d\'entrée si le curseur est dans la 1re moitié de la région, de sortie sinon · souris sur une région : jusqu\'à la souris': 'Fade to the cursor: fade-in if the cursor is in the first half of the region, fade-out otherwise · mouse over a region: to the mouse',
   'Décaler la région choisie d\'un cran de la grille': 'Nudge the selected region by one grid step',
   '+ / − (pavé)': '+ / − (keypad)',
 });
