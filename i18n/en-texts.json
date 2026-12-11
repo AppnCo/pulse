@@ -2143,7 +2143,14 @@
   "Limiteur en service : clic = allumer / éteindre": "Limiter in: click = on / off",
   "Simple : les réglages essentiels": "Simple: the essential settings",
   "Avancé : tous les réglages": "Advanced: all the settings",
-  "Ferme la fenêtre du plugin : ses réglages restent.": "Closes the plugin window: its settings stay."
+  "Ferme la fenêtre du plugin : ses réglages restent.": "Closes the plugin window: its settings stay.",
+  "Exporter le morceau en fichier audio": "Export the song as an audio file",
+  "Exporter le morceau en fichier audio (⌘E)": "Export the song as an audio file (⌘E)",
+  "Ouvrir / fermer la table de mixage": "Open / close the mixer",
+  "Ouvrir / fermer la table de mixage (X)": "Open / close the mixer (X)",
+  "Retour d'effet": "Effect return",
+  "Monte ou baisse le volume. Le chiffre affiché est en dB (0 = volume d'origine).": "Raises or lowers the volume. The number shown is in dB (0 = original volume).",
+  "⌘ + clic = 0 dB": "⌘ + click = 0 dB"
  },
  "patterns": [
   [
