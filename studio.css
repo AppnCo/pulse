@@ -4166,3 +4166,5 @@ body.automation-mode .timeline-group-row.has-auto .group-count { display: none; 
 .fx-pro .scr-col > .rv-eq-head > .fx-row.fx-wide { margin: -8px 0 -8px auto; padding: 0; display: flex; flex-direction: row; align-items: center; gap: 10px; }
 .fx-pro .scr-col > .rv-eq-head > .fx-row.fx-wide .fx-val { display: none; }
 .fx-pro .scr-col > .rv-eq-head:has(> .fx-row) { display: flex; align-items: center; }
+.fx-viz.dl-live .viz-delay .dl-voice, .fx-viz.dl-live .viz-delay .dl-rep { opacity: 0 !important; }   
+.fx-viz.dl-live .rv-live-cv { opacity: 1; }
