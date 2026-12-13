@@ -1843,7 +1843,7 @@
   "Atténuation de 20 dB avant la lampe": "20 dB pad before the tube",
   "Passe-haut : coupe le grave sous la fréquence choisie": "High-pass: cuts the lows below the chosen frequency",
   "Impédance : bas = plus plein, haut = plus fin et brillant": "Impedance: low = fuller, high = thinner and brighter",
-  "Gain : attaque de la lampe. Plus tu montes, plus la voix grogne et saigne": "Gain: drive into the tube. The higher you go, the more the voice growls and bleeds",
+  "Gain : le niveau qui attaque la lampe. Plus tu montes, plus c'est fort et plus la voix grogne et saigne (Sortie pour recaler le volume)": "Gain: the level hitting the tube. The higher you go, the louder it gets and the more the voice growls and bleeds (use Output to set the volume back)",
   "Mordant : pousse les médiums-aigus avant la lampe, la voix perce et saigne": "Bite: pushes the upper mids before the tube, the voice cuts through and bleeds",
   "Grain : dureté et harmoniques de la lampe": "Grit: hardness and harmonics of the tube",
   "Chaleur : grave poussé dans la lampe, aigus arrondis": "Warmth: lows pushed into the tube, rounded highs",
